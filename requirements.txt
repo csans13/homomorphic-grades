@@ -1,0 +1,5 @@
+numpy>=1.26
+phe>=1.5.0
+gmpy2>=2.1          # opsional, dipakai otomatis oleh phe untuk mempercepat aritmetika bilangan besar
+tenseal>=0.3.14
+matplotlib>=3.8
