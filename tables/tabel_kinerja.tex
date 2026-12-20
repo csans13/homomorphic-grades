@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Waktu eksekusi per tahap, rata-rata ± simpangan baku (detik).}
+\label{tab:kinerja}
+\begin{tabular}{llrrrrrr}
+\hline
+Skema & N & Setup (s) & Enkripsi (s) & Evaluasi (s) & Dekripsi (s) & Total (s) & Perulangan \\
+\hline
+Paillier & 100 & 0,0351 $\pm$ 0,0158 & 4,18 $\pm$ 0,0102 & 0,00397 $\pm$ 4,21e-05 & 0,0118 $\pm$ 4,44e-05 & 4,23 $\pm$ 0,0217 & 10 \\
+Paillier & 500 & 0,0413 $\pm$ 0,0255 & 20,7 $\pm$ 0,115 & 0,0198 $\pm$ 3,28e-04 & 0,0118 $\pm$ 1,15e-04 & 20,8 $\pm$ 0,123 & 5 \\
+Paillier & 1.000 & 0,0288 $\pm$ 0,0206 & 41,4 $\pm$ 0,342 & 0,0395 $\pm$ 8,33e-04 & 0,0117 $\pm$ 3,25e-04 & 41,5 $\pm$ 0,355 & 5 \\
+Paillier & 4.000 & 0,0391 $\pm$ 0,0332 & 165 $\pm$ 0,771 & 0,162 $\pm$ 0,0018 & 0,0118 $\pm$ 8,05e-05 & 165 $\pm$ 0,783 & 3 \\
+CKKS & 100 & 0,383 $\pm$ 0,00361 & 0,0106 $\pm$ 1,74e-04 & 0,128 $\pm$ 7,63e-04 & 0,00609 $\pm$ 1,00e-04 & 0,527 $\pm$ 0,00438 & 10 \\
+CKKS & 500 & 0,384 $\pm$ 0,00663 & 0,0107 $\pm$ 2,51e-04 & 0,292 $\pm$ 0,00281 & 0,00616 $\pm$ 6,79e-05 & 0,693 $\pm$ 0,00915 & 10 \\
+CKKS & 1.000 & 0,38 $\pm$ 0,00219 & 0,0107 $\pm$ 1,98e-04 & 0,336 $\pm$ 0,00137 & 0,00608 $\pm$ 1,07e-04 & 0,732 $\pm$ 0,00278 & 10 \\
+CKKS & 4.000 & 0,38 $\pm$ 0,00264 & 0,011 $\pm$ 1,38e-04 & 0,426 $\pm$ 0,00201 & 0,00619 $\pm$ 1,03e-04 & 0,823 $\pm$ 0,00329 & 10 \\
+\hline
+\end{tabular}
+\end{table}
