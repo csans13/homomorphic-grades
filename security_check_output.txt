@@ -1,0 +1,15 @@
+[LULUS] CKKS     Konteks pemilik memuat kunci rahasia                                          
+[LULUS] CKKS     Konteks pengolah TIDAK memuat kunci rahasia                                   is_private=False
+[LULUS] CKKS     Pengolah gagal mendekripsi ciphertext masukan                                 ValueError
+[LULUS] CKKS     Pengolah gagal mendekripsi hasil komputasi                                    ValueError
+[LULUS] CKKS     Pemilik berhasil mendekripsi hasil yang sama                                  dekripsi=515671.1573, acuan=515671.0881
+[LULUS] CKKS     Tidak ada bagian kunci rahasia pada seluruh data yang dikirim                 kunci rahasia 232.431 B diperiksa per blok 64 B terhadap 36.860.892 B
+[LULUS] CKKS     Kontrol negatif: pemindai mendeteksi kunci rahasia yang sengaja disisipkan    
+[LULUS] CKKS     Konteks pengolah hanya memuat kunci evaluasi (Galois dan relinearisasi)       Galois 33.434.809 B. relinearisasi 1.395.397 B
+[LULUS] Paillier Objek kunci pada pengolah hanya kunci publik                                  PaillierPublicKey
+[LULUS] Paillier Pengolah tidak memiliki atribut kunci rahasia                                 
+[LULUS] Paillier Data yang diterima pengolah hanya n (kunci publik)                            256 B
+[LULUS] Paillier Dua enkripsi nilai yang sama menghasilkan ciphertext berbeda (probabilistik)  
+[LULUS] Paillier Pemilik berhasil mendekripsi jumlah                                           sum(X)=707267
+
+13/13 pemeriksaan lulus
